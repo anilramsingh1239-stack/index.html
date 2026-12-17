@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>poorpubgyto7 – PoorPubgYT, BGMI content creator</title>
+<meta name="claude:search" content="Official site of PoorPubgYT (poorpubgyto7), a BGMI content creator on Instagram and YouTube. Browse reels and posts sorted by views, copy the BGMI ID, and send a squad request. Looks like a battle-royale map with a shrinking safe zone.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Rubik:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ece3cc;--panel:#f6f0df;--ink:#1d2a24;--muted:#5d675f;--line:#cfc4a4;--flare:#e8431f;--on-flare:#fff;--zone:#2f6f5e;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10211c;--panel:#18302a;--ink:#efe8d3;--muted:#a3b1a6;--line:#2c4a41;--flare:#ff5a33;--zone:#5fb89f}}
+:root[data-theme="dark"]{--bg:#10211c;--panel:#18302a;--ink:#efe8d3;--muted:#a3b1a6;--line:#2c4a41;--flare:#ff5a33;--zone:#5fb89f}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 Rubik,system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--flare);outline-offset:2px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+nav b{font-family:Bungee,Impact,sans-serif;font-size:18px}
+button,.btn{font:500 15px Rubik,sans-serif;cursor:pointer;border-radius:10px;border:2px solid var(--ink);background:transparent;color:var(--ink);padding:10px 16px;text-decoration:none;display:inline-block}
+.primary{background:var(--flare);border-color:var(--flare);color:var(--on-flare)}
+.hero{position:relative;padding:40px 0 56px;overflow:hidden}
+.zone{position:absolute;right:-120px;top:-40px;width:520px;max-width:90vw;aspect-ratio:1;border:3px dashed var(--zone);border-radius:50%;opacity:.55;animation:shrink 2.4s ease-out both}
+.zone::after{content:"";position:absolute;inset:30%;border:2px solid var(--flare);border-radius:50%;opacity:.7}
+@keyframes shrink{from{transform:scale(1.8);opacity:0}to{transform:scale(1);opacity:.55}}
+@media (prefers-reduced-motion:reduce){.zone{animation:none}}
+h1{font-family:Bungee,Impact,sans-serif;font-weight:400;font-size:clamp(40px,10vw,92px);line-height:.95;margin:0 0 14px;letter-spacing:-.01em;position:relative}
+.lead{font-size:18px;max-width:46ch;color:var(--muted);margin:0 0 22px;position:relative}
+.row{display:flex;flex-wrap:wrap;gap:10px;position:relative}
+.id{display:inline-flex;align-items:center;gap:10px;background:var(--panel);border:2px solid var(--line);border-radius:12px;padding:6px 6px 6px 14px;margin-bottom:16px;position:relative}
+.id code{font:600 16px Rubik,monospace}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:var(--panel);border:2px solid var(--line);border-radius:14px}
+.stats div{padding:16px;border-right:2px solid var(--line)}
+.stats div:last-child{border:0}
+.stats b{display:block;font-family:Bungee,Impact,sans-serif;font-size:28px;font-weight:400}
+.stats span{color:var(--muted);font-size:14px}
+h2{font-family:Bungee,Impact,sans-serif;font-weight:400;font-size:28px;margin:48px 0 14px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.tools input,.tools select,form input,form select,form textarea{font:400 15px Rubik,sans-serif;padding:10px 12px;border:2px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);min-width:0}
+.tools input{flex:1;min-width:160px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.card{background:var(--panel);border:2px solid var(--line);border-radius:14px;overflow:hidden}
+.thumb{aspect-ratio:4/5;display:flex;align-items:flex-end;padding:12px;font-family:Bungee,Impact,sans-serif;font-size:20px;line-height:1.05;color:#fff}
+.card .meta{padding:12px 14px}
+.bar{height:6px;background:var(--line);border-radius:3px;margin-top:8px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--flare)}
+.tag{font-size:13px;color:var(--muted)}
+.empty{padding:28px;border:2px dashed var(--line);border-radius:14px;color:var(--muted)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:700px){.two{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.stats div:nth-child(2){border-right:0}.stats div:nth-child(-n+2){border-bottom:2px solid var(--line)}}
+form{display:grid;gap:10px;background:var(--panel);border:2px solid var(--line);border-radius:14px;padding:18px}
+label{font-size:14px;color:var(--muted);display:grid;gap:4px}
+.out{font-size:14px;color:var(--muted);min-height:20px}
+footer{margin:56px 0 24px;color:var(--muted);font-size:14px}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.on{opacity:1}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><b>poorpubgyto7</b><button id="theme" type="button" aria-label="Switch light or dark theme">Theme</button></nav>
+
+<header class="hero">
+<div class="zone" aria-hidden="true"></div>
+<h1>PoorPubgYT</h1>
+<p class="lead">Official account of a BGMI lover and content creator. Gameplay reels, rank pushes and squad invites.</p>
+<div class="id"><span>BGMI ID</span><code id="bid">576237633</code><button id="copy" type="button" class="primary">Copy ID</button></div>
+<div class="row">
+<a class="btn primary" href="https://www.youtube.com/@PoorPubgYT" target="_blank" rel="noopener">Watch on YouTube</a>
+<a class="btn" href="https://www.instagram.com/poorpubgyto7/" target="_blank" rel="noopener">Follow on Instagram</a>
+<button id="share" type="button">Share this site</button>
+</div>
+</header>
+
+<section class="stats" aria-label="Instagram stats">
+<div><b>85</b><span>posts</span></div>
+<div><b>29</b><span>followers</span></div>
+<div><b>307</b><span>following</span></div>
+<div><b>176</b><span>views, last 30 days</span></div>
+</section>
+
+<h2>Content</h2>
+<div class="tools">
+<input id="q" type="search" placeholder="Search titles" aria-label="Search titles">
+<div class="chips" role="group" aria-label="Filter by type">
+<button class="chip" type="button" data-f="all" aria-pressed="true">All</button>
+<button class="chip" type="button" data-f="Reel" aria-pressed="false">Reels</button>
+<button class="chip" type="button" data-f="Post" aria-pressed="false">Posts</button>
+<button class="chip" type="button" data-f="pin" aria-pressed="false">Pinned</button>
+</div>
+<select id="sort" aria-label="Sort">
+<option value="views">Most viewed</option>
+<option value="low">Least viewed</option>
+<option value="title">Title A to Z</option>
+</select>
+</div>
+<div id="grid" class="grid"></div>
+<p class="tag" id="total"></p>
+
+<h2>Tools for the channel</h2>
+<div class="two">
+<form id="squad">
+<b>Squad request</b>
+<label>Your name<input id="n" required placeholder="Player name"></label>
+<label>Mode<select id="m"><option>Classic</option><option>TDM</option><option>Rank push</option><option>Custom room</option></select></label>
+<label>Your BGMI ID<input id="i" inputmode="numeric" placeholder="Optional"></label>
+<button class="primary" type="submit">Copy message and open Instagram</button>
+<div class="out" id="sout" role="status"></div>
+</form>
+<form id="calc">
+<b>Growth planner</b>
+<label>Followers goal<input id="g" type="number" min="30" value="100"></label>
+<label>New followers per month<input id="r" type="number" min="1" value="10"></label>
+<button class="primary" type="submit">Estimate time</button>
+<div class="out" id="cout" role="status">Starts from 29 followers. Change the numbers to plan your goal.</div>
+</form>
+</div>
+
+<footer>Fan and creator site for @poorpubgyto7. Not affiliated with Krafton or BGMI.</footer>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+var posts=[
+{t:"Badla Lena He Baasit",v:2825,k:"Reel",pin:1,c:"#2f6f5e,#1d2a24"},
+{t:"Season Archives Ranks",v:1936,k:"Reel",c:"#b8860b,#3b2f12"},
+{t:"Container Fight Clip",v:1947,k:"Post",c:"#2d5d7e,#16283a"},
+{t:"Kahin Pyar Ho Na Jaye",v:642,k:"Reel",c:"#7d3a6b,#2b1630"},
+{t:"Highway Ride Moment",v:548,k:"Reel",pin:1,c:"#a3452a,#2c1a14"},
+{t:"Yellow Jacket Edit",v:334,k:"Reel",c:"#c28a1d,#3a2a0e"}
+];
+var f="all",grid=document.getElementById("grid");
+function nf(n){return n.toLocaleString("en-US")}
+function draw(){
+var q=document.getElementById("q").value.toLowerCase(),s=document.getElementById("sort").value;
+var l=posts.filter(function(p){return (f=="all"||(f=="pin"?p.pin:p.k==f))&&p.t.toLowerCase().indexOf(q)>-1});
+l.sort(function(a,b){return s=="views"?b.v-a.v:s=="low"?a.v-b.v:a.t.localeCompare(b.t)});
+var max=2825;
+grid.innerHTML=l.length?"":'<div class="empty">No content matches. Clear the search or pick All.</div>';
+l.forEach(function(p){var d=document.createElement("div");d.className="card";
+d.innerHTML='<div class="thumb" style="background:linear-gradient(160deg,'+p.c.split(",")[0]+','+p.c.split(",")[1]+')">'+p.t+'</div><div class="meta"><b>'+nf(p.v)+' views</b><div class="tag">'+p.k+(p.pin?" · Pinned":"")+'</div><div class="bar"><i style="width:'+Math.round(p.v/max*100)+'%"></i></div></div>';
+grid.appendChild(d)});
+document.getElementById("total").textContent=l.length+" of "+posts.length+" shown. Combined views: "+nf(l.reduce(function(a,p){return a+p.v},0))+".";
+}
+document.getElementById("q").oninput=draw;document.getElementById("sort").onchange=draw;
+document.querySelectorAll(".chip").forEach(function(b){b.onclick=function(){f=b.dataset.f;document.querySelectorAll(".chip").forEach(function(x){x.setAttribute("aria-pressed",x==b)});draw()}});
+draw();
+var tt;function toast(m){var t=document.getElementById("toast");t.textContent=m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(function(){t.classList.remove("on")},1800)}
+function copy(txt,ok){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){toast(ok)},function(){toast("Copy blocked. Select the text and copy it.")})}else toast("Copy not supported here.")}
+document.getElementById("copy").onclick=function(){copy("576237633","BGMI ID copied")};
+document.getElementById("share").onclick=function(){if(navigator.share){navigator.share({title:"PoorPubgYT",url:location.href}).catch(function(){})}else copy(location.href,"Link copied")};
+document.getElementById("squad").onsubmit=function(e){e.preventDefault();
+var msg="Hi PoorPubgYT! I'm "+document.getElementById("n").value+". I want to squad up for "+document.getElementById("m").value+"."+(document.getElementById("i").value?" My BGMI ID is "+document.getElementById("i").value+".":"");
+copy(msg,"Message copied. Paste it in the DM");
+document.getElementById("sout").textContent=msg;
+window.open("https://ig.me/m/poorpubgyto7","_blank","noopener")};
+document.getElementById("calc").onsubmit=function(e){e.preventDefault();
+var g=+document.getElementById("g").value,r=+document.getElementById("r").value,o=document.getElementById("cout");
+if(!(g>29)||!(r>0)){o.textContent="Enter a goal above 29 and a monthly gain above 0.";return}
+var m=Math.ceil((g-29)/r);o.textContent="About "+m+" month"+(m>1?"s":"")+" to reach "+nf(g)+" followers at "+r+" per month."};
+var th=document.getElementById("theme");
+th.onclick=function(){var r=document.documentElement,dark=r.dataset.theme?r.dataset.theme=="dark":matchMedia("(prefers-color-scheme:dark)").matches;r.dataset.theme=dark?"light":"dark";try{localStorage.setItem("th",r.dataset.theme)}catch(x){}};
+try{var s=localStorage.getItem("th");if(s)document.documentElement.dataset.theme=s}catch(x){}
+</script>
+</body>
+</html>
